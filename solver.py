@@ -86,7 +86,7 @@ class PuzzleGraph:
         self.uniform_weight = len({e.weight for e in self.edges}) == 1
 
     def upper_bound(self, cur: str, used_mask: int) -> int:
-        # Обчислює допустиму верхню оцінку залишку довжини шляху з вершини (перевірить).
+        # Обчислює допустиму верхню оцінку залишку довжини шляху з вершини
         vis = {cur}
         queue = [cur]
         in_r: dict[str, int] = defaultdict(int)
