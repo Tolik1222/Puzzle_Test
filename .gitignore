@@ -1,0 +1,14 @@
+# Віртуальне оточення
+.venv/
+venv/
+
+# Змінне середовище
+.env
+
+# Кеш Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+
